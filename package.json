@@ -17,7 +17,7 @@
     "express-ejs-layouts": "^2.5.1",
     "net-snmp": "^3.26.0",
     "node-telegram-bot-api": "^0.66.0",
-    "nodemailer": "^7.0.11",
+    "nodemailer": "^8.0.4",
     "ping": "^1.0.0",
     "pm2": "^6.0.13",
     "puppeteer": "^24.32.0",
